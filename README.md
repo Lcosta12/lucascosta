@@ -13,14 +13,14 @@ I enjoy building reliable applications, learning new technologies, and improving
 ---
 
 ### 📊 My GitHub Stats
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USERNAME&layout=compact&theme=radical)  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USERNAME&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lcosta12&layout=compact&theme=radical)  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Lcosta12&show_icons=true&theme=radical)
 
 ---
 
 ### 🌐 Connect with me
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-LINKEDIN)  
-[![Gmail](https://img.shields.io/badge/-Gmail-red?logo=Gmail&logoColor=white)](mailto:seuemail@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-costa-lkd)  
+[![Gmail](https://img.shields.io/badge/-Gmail-red?logo=Gmail&logoColor=white)](mailto:lucascosta120903@gmail.com)
 
 ---
 ✨ *"Keep learning, keep building, keep growing."*
