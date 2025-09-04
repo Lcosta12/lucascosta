@@ -8,13 +8,11 @@ I enjoy building reliable applications, learning new technologies, and improving
 - 🚀 Passionate about web development and scalable systems  
 - 📚 Lifelong learner, always exploring new technologies  
 - 🤝 Open to collaborating on impactful projects  
-- 🎯 Focused on clean code, performance, and good practices  
 
 ---
 
 ### 📊 My GitHub Stats
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lcosta12&layout=compact&theme=radical)  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Lcosta12&show_icons=true&theme=radical)
 
 ---
 
